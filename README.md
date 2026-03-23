@@ -15,7 +15,7 @@ https://web.archive.org/web/20090216180017/https://www.turbosquid.com/FullPrevie
 <img width="550" src="CatCartoon.png"/>
 The unofficial git mirror of the CAT CARTOON.zip Turbosquid 3D model
 
-## Credits:
+## Credits
 Non-rigged model was found by [addy1983 (Addy Gamer)](https://www.youtube.com/@addy1983) on one of his hard drives
 
 Rigged model (animated) was found by [Fairowranthurus (Erik Beyer)](https://www.youtube.com/@Fairowranthurus) on his hard drive
@@ -24,7 +24,7 @@ Rigged model (tpose) was made by [B!3LSFM](https://www.youtube.com/@Bi3LSFM) via
 
 Original model made by [Andrey Kravchenko](https://www.turbosquid.com/Search/Artists/Andrey-Kravchenko)
 
-## What do i download?:
+## What to download?
 Note: the model is for 3dsmax only
 
 [4.max](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Rigged/Animation/4.max): Rigged model (animated)
@@ -43,4 +43,4 @@ Note: the model is for 3dsmax only
 The repo and it's content is licsensed under the [`Apache 2.0 License`](https://github.com/Andres9890/CAT-CARTOON.zip/blob/main/LICENSE)
 
 >[!WARNING]
-> In no way am I responsible for anything that happens/might happen when you use/distribute/edit this 3D model in any way, including, but not limited to, legal and copyright issues
+> I am not responsible nor liable for any consequences arising from the use, distribution, modification, or other handling of this 3D model, including, but not limited to, legal or copyright-related issues
