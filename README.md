@@ -3,14 +3,14 @@
 [IA Button]: https://img.shields.io/badge/Archive.org_Page-black?logo=internetarchive&logoColor=white
 [IA Link]:
 https://archive.org/details/cat-cartoon.zip 'Archive.org Page.'
-[Ts Button]: https://img.shields.io/badge/Original_Turbosquid_Page-orange?logo=turbosquid&logoColor=white
-[Ts Link]:
-https://web.archive.org/web/20090216180017/https://www.turbosquid.com/FullPreview/Index.cfm/ID/223226 'Original Turbosquid Page.'
+[TS Button]: https://img.shields.io/badge/Archived_Turbosquid_Page-orange?logo=turbosquid&logoColor=white
+[TS Link]:
+https://web.archive.org/web/20090216180017/https://www.turbosquid.com/FullPreview/Index.cfm/ID/223226 'Archived Turbosquid Page.'
 
 # CAT CARTOON.zip
 [![License Button]][License Link]
 [![IA Button]][IA Link]
-[![Ts Button]][Ts Link]
+[![TS Button]][TS Link]
 
 <img width="550" src="CatCartoon.png"/>
 The unofficial git mirror of the CAT CARTOON.zip Turbosquid 3D model
@@ -27,20 +27,20 @@ Original model made by [Andrey Kravchenko](https://www.turbosquid.com/Search/Art
 ## What to download?
 Note: the model is for 3dsmax only
 
-[4.max](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Rigged/Animation/4.max): Rigged model (animated)
+4.max: Rigged model (animated) [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.1.31/4.max) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Rigged/Animation/4.max)
 
-[Cat tpose01.max](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Rigged/Tpose/Cat%20tpose01.max): Rigged model (tpose)
+Cat tpose01.max: Rigged model (tpose) [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.1.31/Cat.tpose01.max) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Rigged/Tpose/Cat%20tpose01.max)
 
-[Cat model without bones.max](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Non-rigged/Cat%20model%20without%20bones.max): Non-rigged model
+Cat model without bones.max: Non-rigged model [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.1.31/Cat.model.without.bones.max) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Non-rigged/Cat%20model%20without%20bones.max)
 
-[Textures](https://github.com/Andres9890/CAT-CARTOON.zip/tree/main/Textures): Textures
+[Textures](https://github.com/Andres9890/CAT-CARTOON.zip/tree/main/Textures): Model textures
 
-[Cat-(animation).zip](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Cat-(animation).zip): Full rigged animated zip
+Cat-(animation).zip: Full rigged animated zip [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.1.31/Cat-.animation.zip) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Cat-(animation).zip)
 
-[Cat-(tpose).zip](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Cat-(tpose).zip): Full rigged tpose zip
+Cat-(tpose).zip: Full rigged tpose zip [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.1.31/Cat-.tpose.zip) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Cat-(tpose).zip)
 
 ## License:
-The repo and it's content is licsensed under the [`Apache 2.0 License`](https://github.com/Andres9890/CAT-CARTOON.zip/blob/main/LICENSE)
+The repository is licsensed under the [`Apache 2.0 License`](https://github.com/Andres9890/CAT-CARTOON.zip/blob/main/LICENSE)
 
 >[!WARNING]
 > I am not responsible nor liable for any consequences arising from the use, distribution, modification, or other handling of this 3D model, including, but not limited to, legal or copyright-related issues
