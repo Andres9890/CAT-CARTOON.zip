@@ -43,4 +43,4 @@ Cat-(tpose).zip: Full rigged tpose zip [(Download from release)](https://github.
 The repository is licsensed under the [`Apache 2.0 License`](https://github.com/Andres9890/CAT-CARTOON.zip/blob/main/LICENSE)
 
 >[!WARNING]
-> I am not responsible nor liable for any consequences arising from the use, distribution, modification, or other handling of this 3D model, including, but not limited to, legal or copyright-related issues
+> I am not responsible nor liable for any consequences arising from the use, distribution, modification, or other handling of this 3D model, including, but not limited to, legal or copyright/copyright-related issues
