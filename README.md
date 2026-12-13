@@ -16,6 +16,12 @@ https://web.archive.org/web/20090216180017/https://www.turbosquid.com/FullPrevie
 The unofficial git mirror of the CAT CARTOON.zip Turbosquid 3D model
 
 ## Credits
+2008:
+Model was found by [red (baldi)](https://www.youtube.com/@Baldi_Stinky)
+
+Fixed whiskers model was made by [B!3LSFM](https://www.youtube.com/@Bi3LSFM) via the model
+
+2004:
 Non-rigged model was found by [addy1983 (Addy Gamer)](https://www.youtube.com/@addy1983) on one of his hard drives
 
 Rigged model (animated) was found by [Fairowranthurus (Erik Beyer)](https://www.youtube.com/@Fairowranthurus) on his hard drive
@@ -25,19 +31,46 @@ Rigged model (tpose) was made by [B!3LSFM](https://www.youtube.com/@Bi3LSFM) via
 Original model made by [Andrey Kravchenko](https://www.turbosquid.com/Search/Artists/Andrey-Kravchenko)
 
 ## What to download?
-Note: the model is for 3dsmax only
+Note: the 2004 version is for 3dsmax only, the 2008 version also has OBJ, 3DS, LWO, 3DM and XSI exports (exports are not rigged)
 
-4.max: Rigged model (animated) [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.1.31/4.max) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Rigged/Animation/4.max)
+2008 version:
 
-Cat tpose01.max: Rigged model (tpose) [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.1.31/Cat.tpose01.max) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Rigged/Tpose/Cat%20tpose01.max)
+cat_upd.max: Model [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat_upd.max) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat_upd.max)
 
-Cat model without bones.max: Non-rigged model [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.1.31/Cat.model.without.bones.max) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Non-rigged/Cat%20model%20without%20bones.max)
+cat_for_3dsMax9_upd_03.02.2008.zip: Full model zip [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat_for_3dsMax9_upd_03.02.2008.zip) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat_for_3dsMax9_upd_03.02.2008.zip)
 
-[Textures](https://github.com/Andres9890/CAT-CARTOON.zip/tree/main/Textures): Model textures
+FixedWhiskers.max: Fixed whiskers model [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/FixedWhiskers.max) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/FixedWhiskers.max)
 
-Cat-(animation).zip: Full rigged animated zip [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.1.31/Cat-.animation.zip) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Cat-(animation).zip)
+FixedWhiskers.rar: Full fixed whiskers rar [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/FixedWhiskers.rar) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/FixedWhiskers.rar)
 
-Cat-(tpose).zip: Full rigged tpose zip [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.1.31/Cat-.tpose.zip) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/Cat-(tpose).zip)
+[Textures](https://github.com/Andres9890/CAT-CARTOON.zip/tree/main/2008/textures): Model textures
+
+cat.obj: OBJ model [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat.obj) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat.obj)
+
+cat.mtl: OBJ material [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat.mtl) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat.mtl)
+
+cat.3ds: 3DS model [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat.3ds) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat.3ds)
+
+cat.lwo: LWO model [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat.lwo) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat.lwo)
+
+cat.3dm: 3DM model [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat.3dm) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat.3dm)
+
+cat.xsi: XSI model [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat.xsi) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat.xsi)
+
+
+2004 version:
+
+4.max: Rigged model (animated) [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/4.max) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/Rigged/Animation/4.max)
+
+Cat tpose01.max: Rigged model (tpose) [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/Cat.tpose01.max) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/Rigged/Tpose/Cat%20tpose01.max)
+
+Cat model without bones.max: Non-rigged model [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/Cat.model.without.bones.max) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/Non-rigged/Cat%20model%20without%20bones.max)
+
+[Textures](https://github.com/Andres9890/CAT-CARTOON.zip/tree/main/2004/textures): Model textures
+
+Cat-(animation).zip: Full rigged animated zip [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/Cat-.animation.zip) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/Cat-(animation).zip)
+
+Cat-(tpose).zip: Full rigged tpose zip [(Download from release)](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/Cat-.tpose.zip) [(Download from repository)](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/Cat-(tpose).zip)
 
 ## License:
 The repository is licsensed under the [`Apache 2.0 License`](https://github.com/Andres9890/CAT-CARTOON.zip/blob/main/LICENSE)
