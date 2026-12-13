@@ -17,11 +17,13 @@ The unofficial git mirror of the CAT CARTOON.zip Turbosquid 3D model
 
 ## Credits
 2008:
+
 Model was found by [red (baldi)](https://www.youtube.com/@Baldi_Stinky)
 
 Fixed whiskers model was made by [B!3LSFM](https://www.youtube.com/@Bi3LSFM) via the model
 
 2004:
+
 Non-rigged model was found by [addy1983 (Addy Gamer)](https://www.youtube.com/@addy1983) on one of his hard drives
 
 Rigged model (animated) was found by [Fairowranthurus (Erik Beyer)](https://www.youtube.com/@Fairowranthurus) on his hard drive
