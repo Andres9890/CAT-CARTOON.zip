@@ -32,6 +32,8 @@ Fixed whiskers model was made by [B!3LSFM](https://www.youtube.com/@Bi3LSFM) via
 
 2004:
 
+Model was found by [red (baldi)](https://www.youtube.com/@Baldi_Stinky)
+
 Non-rigged model was found by [addy1983 (Addy Gamer)](https://www.youtube.com/@addy1983) on one of his hard drives
 
 Rigged model (animated) was found by [Fairowranthurus (Erik Beyer)](https://www.youtube.com/@Fairowranthurus) on his hard drive
@@ -99,6 +101,16 @@ cat.xsi: XSI model<br>
 
 
 ### 2004 version:
+
+cat.max: Model<br>
+[![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/cat.max)
+[![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/cat.max)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2004/cat.max)
+
+cat_old_For_3dsMax5.zip: Full model zip<br>
+[![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/cat_old_For_3dsMax5.zip)
+[![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/cat_old_For_3dsMax5.zip)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2004/cat_old_For_3dsMax5.zip)
 
 4.max: Rigged model (animated)<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/4.max)
