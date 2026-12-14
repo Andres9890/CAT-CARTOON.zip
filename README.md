@@ -142,7 +142,7 @@ Cat-(tpose).zip: Full rigged tpose zip<br>
 [![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2004/Cat-%28t-pose%29.zip)
 
 ## License:
-The repository is licensed under the [`Apache 2.0 License`](https://github.com/Andres9890/CAT-CARTOON.zip/blob/main/LICENSE)
+The repository is licensed under the [`Apache 2.0 License`](https://github.com/Andres9890/CAT-CARTOON.zip/blob/main/LICENSE), the 3D model files are licensed under the 2008 and/or the 2004 EULA and copyright policy: [2008 EULA](https://web.archive.org/web/20080225171707/http://www.turbosquid.com/OneOff/Eula.cfm) - [2008 copyright policy](https://web.archive.org/web/20080218150502/http://www.turbosquid.com/CopyrightPolicy) - [2004 EULA](https://web.archive.org/web/20040603052146/http://www.turbosquid.com/OneOff/EULA.cfm) - 2004 copyright policy (unavailable) 
 
 >[!WARNING]
 > I am not responsible nor liable for any consequences arising from the use, distribution, modification, or other handling of this 3D model, including, but not limited to, legal or copyright/copyright-related issues
