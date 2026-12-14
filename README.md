@@ -19,7 +19,7 @@ https://web.archive.org/web/20090216180017/https://www.turbosquid.com/FullPrevie
 [![TS Button]][TS Link]
 
 <img width="550" src="CatCartoon.png"/>
-The unofficial git mirror of the CAT CARTOON.zip Turbosquid 3D model
+The unofficial git mirror of the CAT CARTOON.zip TurboSquid 3D model
 
 ## Credits
 Original model made by [Andrey Kravchenko](https://www.turbosquid.com/Search/Artists/Andrey-Kravchenko)
