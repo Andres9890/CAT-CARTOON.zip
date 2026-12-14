@@ -9,7 +9,9 @@ https://web.archive.org/web/20090216180017/https://www.turbosquid.com/FullPrevie
 
 [Release Button]: https://img.shields.io/badge/Download_from_Release-2ea44f?logo=github&logoColor=white
 [Repo Button]: https://img.shields.io/badge/Download_from_Repository-0969da?logo=github&logoColor=white
+[IA Download Button]: https://img.shields.io/badge/Download_from_IA-black?logo=internetarchive&logoColor=white
 [Browse Button]: https://img.shields.io/badge/Browse_Folder-6e7781?logo=github&logoColor=white
+[IA Browse Button]: https://img.shields.io/badge/Browse_on_IA-black?logo=internetarchive&logoColor=white
 
 # CAT CARTOON.zip
 [![License Button]][License Link]
@@ -44,45 +46,56 @@ Note: the 2004 version is for 3dsmax only, the 2008 version also has OBJ, 3DS, L
 cat_upd.max: Model<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat_upd.max)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat_upd.max)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2008/cat_upd.max)
 
 cat_for_3dsMax9_upd_03.02.2008.zip: Full model zip<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat_for_3dsMax9_upd_03.02.2008.zip)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat_for_3dsMax9_upd_03.02.2008.zip)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2008/cat_for_3dsMax9_upd_03.02.2008.zip)
 
 FixedWhiskers.max: Fixed whiskers model<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/FixedWhiskers.max)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/FixedWhiskers.max)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2008/FixedWhiskers/FixedWhiskers.max)
 
 FixedWhiskers.rar: Full fixed whiskers rar<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/FixedWhiskers.rar)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/FixedWhiskers.rar)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2008/FixedWhiskers.rar)
 
 Textures: Model textures<br>
 [![Browse Button]](https://github.com/Andres9890/CAT-CARTOON.zip/tree/main/2008/textures)
+[![IA Browse Button]](https://archive.org/download/cat-cartoon.zip/2008/textures/)
 
 cat.obj: OBJ model<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat.obj)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat.obj)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2008/cat.obj)
 
 cat.mtl: OBJ material<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat.mtl)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat.mtl)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2008/cat.mtl)
 
 cat.3ds: 3DS model<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat.3ds)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat.3ds)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2008/cat.3ds)
 
 cat.lwo: LWO model<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat.lwo)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat.lwo)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2008/cat.lwo)
 
 cat.3dm: 3DM model<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat.3dm)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat.3dm)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2008/cat.3dm)
 
 cat.xsi: XSI model<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat.xsi)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat.xsi)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2008/cat.xsi)
 
 
 ### 2004 version:
@@ -90,25 +103,31 @@ cat.xsi: XSI model<br>
 4.max: Rigged model (animated)<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/4.max)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/Rigged/Animation/4.max)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2004/Rigged%20model/Animation/4.max)
 
 Cat tpose01.max: Rigged model (tpose)<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/Cat.tpose01.max)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/Rigged/Tpose/Cat%20tpose01.max)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2004/Rigged%20model/Tpose/Cat%20tpose01.max)
 
 Cat model without bones.max: Non-rigged model<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/Cat.model.without.bones.max)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/Non-rigged/Cat%20model%20without%20bones.max)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2004/Non-rigged%20model/Cat%20model%20without%20bones.max)
 
 Textures: Model textures<br>
 [![Browse Button]](https://github.com/Andres9890/CAT-CARTOON.zip/tree/main/2004/textures)
+[![IA Browse Button]](https://archive.org/download/cat-cartoon.zip/2004/textures/)
 
 Cat-(animation).zip: Full rigged animated zip<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/Cat-.animation.zip)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/Cat-(animation).zip)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2004/Cat-%28animation%29.zip)
 
 Cat-(tpose).zip: Full rigged tpose zip<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/Cat-.tpose.zip)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/Cat-(tpose).zip)
+[![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2004/Cat-%28t-pose%29.zip)
 
 ## License:
 The repository is licensed under the [`Apache 2.0 License`](https://github.com/Andres9890/CAT-CARTOON.zip/blob/main/LICENSE)
