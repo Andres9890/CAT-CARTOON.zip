@@ -20,6 +20,8 @@ https://web.archive.org/web/20090216180017/https://www.turbosquid.com/FullPrevie
 The unofficial git mirror of the CAT CARTOON.zip Turbosquid 3D model
 
 ## Credits
+Original model made by [Andrey Kravchenko](https://www.turbosquid.com/Search/Artists/Andrey-Kravchenko)
+
 2008:
 
 Model was found by [red (baldi)](https://www.youtube.com/@Baldi_Stinky)
@@ -34,12 +36,10 @@ Rigged model (animated) was found by [Fairowranthurus (Erik Beyer)](https://www.
 
 Rigged model (tpose) was made by [B!3LSFM](https://www.youtube.com/@Bi3LSFM) via the rigged animated model
 
-Original model made by [Andrey Kravchenko](https://www.turbosquid.com/Search/Artists/Andrey-Kravchenko)
-
 ## What to download?
 Note: the 2004 version is for 3dsmax only, the 2008 version also has OBJ, 3DS, LWO, 3DM and XSI exports (exports are not rigged)
 
-2008 version:
+### 2008 version:
 
 cat_upd.max: Model<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat_upd.max)
@@ -85,7 +85,7 @@ cat.xsi: XSI model<br>
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat.xsi)
 
 
-2004 version:
+### 2004 version:
 
 4.max: Rigged model (animated)<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/4.max)
