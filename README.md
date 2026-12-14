@@ -50,6 +50,10 @@ cat_upd.max: Model<br>
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat_upd.max)
 [![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2008/cat_upd.max)
 
+textures: Model textures<br>
+[![Browse Button]](https://github.com/Andres9890/CAT-CARTOON.zip/tree/main/2008/textures)
+[![IA Browse Button]](https://archive.org/download/cat-cartoon.zip/2008/textures/)
+
 cat_for_3dsMax9_upd_03.02.2008.zip: Full model zip<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat_for_3dsMax9_upd_03.02.2008.zip)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/cat_for_3dsMax9_upd_03.02.2008.zip)
@@ -64,10 +68,6 @@ FixedWhiskers.rar: Full fixed whiskers rar<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/FixedWhiskers.rar)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2008/FixedWhiskers.rar)
 [![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2008/FixedWhiskers.rar)
-
-Textures: Model textures<br>
-[![Browse Button]](https://github.com/Andres9890/CAT-CARTOON.zip/tree/main/2008/textures)
-[![IA Browse Button]](https://archive.org/download/cat-cartoon.zip/2008/textures/)
 
 cat.obj: OBJ model<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2008.02.03/cat.obj)
@@ -107,6 +107,10 @@ cat.max: Model<br>
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/cat.max)
 [![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2004/cat.max)
 
+textures: Model textures<br>
+[![Browse Button]](https://github.com/Andres9890/CAT-CARTOON.zip/tree/main/2004/textures)
+[![IA Browse Button]](https://archive.org/download/cat-cartoon.zip/2004/textures/)
+
 cat_old_For_3dsMax5.zip: Full model zip<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/cat_old_For_3dsMax5.zip)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/cat_old_For_3dsMax5.zip)
@@ -126,10 +130,6 @@ Cat model without bones.max: Non-rigged model<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/Cat.model.without.bones.max)
 [![Repo Button]](https://raw.githubusercontent.com/Andres9890/CAT-CARTOON.zip/refs/heads/main/2004/Non-rigged/Cat%20model%20without%20bones.max)
 [![IA Download Button]](https://archive.org/download/cat-cartoon.zip/2004/Non-rigged%20model/Cat%20model%20without%20bones.max)
-
-Textures: Model textures<br>
-[![Browse Button]](https://github.com/Andres9890/CAT-CARTOON.zip/tree/main/2004/textures)
-[![IA Browse Button]](https://archive.org/download/cat-cartoon.zip/2004/textures/)
 
 Cat-(animation).zip: Full rigged animated zip<br>
 [![Release Button]](https://github.com/Andres9890/CAT-CARTOON.zip/releases/download/v2004.01.31/Cat-.animation.zip)
