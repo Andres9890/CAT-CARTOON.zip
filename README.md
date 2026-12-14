@@ -3,9 +3,9 @@
 [IA Button]: https://img.shields.io/badge/IA_Page-black?logo=internetarchive&logoColor=white
 [IA Link]:
 https://archive.org/details/cat-cartoon.zip 'IA Page.'
-[TS Button]: https://img.shields.io/badge/Archived_Turbosquid_Page-orange?logo=turbosquid&logoColor=white
+[TS Button]: https://img.shields.io/badge/Archived_TurboSquid_Page-orange?logo=turbosquid&logoColor=white
 [TS Link]:
-https://web.archive.org/web/20090216180017/https://www.turbosquid.com/FullPreview/Index.cfm/ID/223226 'Archived Turbosquid Page.'
+https://web.archive.org/web/20090216180017/https://www.turbosquid.com/FullPreview/Index.cfm/ID/223226 'Archived TurboSquid Page.'
 
 [Release Button]: https://img.shields.io/badge/Download_from_Release-2ea44f?logo=github&logoColor=white
 [Repo Button]: https://img.shields.io/badge/Download_from_Repository-0969da?logo=github&logoColor=white
